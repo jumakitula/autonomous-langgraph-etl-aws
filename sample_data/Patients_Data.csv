@@ -1,0 +1,212 @@
+Case Number,Date,Age Years,Age Months,Sex,Total Visit Count,Place of Death,Diagnosis code 1,Diagnosis code 2,Diagnosis code 3,Place of Incident,Fire Involvement,P1,P2,P3,Alcohol,Drug,Reported Reason of Death
+XX04302XXXX,########,71,0,M,1,2,62,,,Home,0,1893,1820,0,0,0,Heart attack
+XX04307XXXX,########,0,8,M,0,0,53,,,Home,0,4010,1807,0,0,0,Hemorrhagic stroke
+XX04642XXXX,########,7,0,F,2,2,59,,,Not recorded,0,1893,0,0,0,0,Heart attack
+XX04645XXXX,########,2,0,M,1,2,62,,,Home,0,4076,1807,0,0,0,Heart attack
+XX04650XXXX,########,18,0,F,1,2,71,,,Home,0,649,0,0,0,0,Heart attack
+XX04653XXXX,########,0,12,F,1,1,53,,,Home,0,4076,1807,0,0,0,Heart attack
+XX04661XXXX,########,5,0,F,1,2,59,75,62,Not recorded,0,1807,0,0,0,0,Heart attack
+XX04664XXXX,########,3,0,F,2,2,59,,,Home,0,4076,0,0,0,0,Heart attack
+XX04666XXXX,########,0,14,M,1,2,62,,,Not recorded,0,4074,0,0,0,0,Heart attack
+XX04667XXXX,########,0,18,F,4,2,41,,,Not recorded,0,1819,0,0,0,0,Other
+XX04676XXXX,########,0,5,M,2,2,62,,,Home,0,679,1807,0,0,0,Heart attack
+XX04679XXXX,########,2,0,M,1,2,59,,,Home,0,115,0,0,0,0,Hemorrhagic stroke
+XX04680XXXX,########,2,0,M,1,2,59,,,Home,0,4076,0,0,0,0,Hemorrhagic stroke
+XX04686XXXX,########,6,0,F,2,2,53,,,Home,0,611,649,0,0,0,Suicide
+XX04687XXXX,########,6,0,M,2,2,53,75,62,Public property,0,1893,0,0,0,0,Suicide
+XX04870XXXX,########,37,0,F,1,2,62,75,58,Home,0,3287,0,0,0,1,Heart attack
+XX04871XXXX,########,0,17,M,2,2,62,75,58,Home,0,5016,0,0,0,0,Heart attack
+XX04872XXXX,########,13,0,F,1,2,62,76,59,Home,0,3287,0,0,0,0,Heart attack
+XX05128XXXX,########,43,0,M,1,2,59,85,68,Street,0,428,0,0,1,0,Hemorrhagic stroke
+XX05130XXXX,########,20,0,F,2,2,52,85,68,Home,0,649,0,0,1,0,Heart attack
+XX05133XXXX,########,58,0,M,1,2,62,82,53,Home,0,4078,0,0,1,0,Heart attack
+XX05146XXXX,########,5,0,M,1,2,59,,,Home,0,4076,0,0,0,0,Hemorrhagic stroke
+XX05150XXXX,########,23,0,M,2,2,62,,,Not recorded,0,1807,0,0,0,0,Heart attack
+XX05340XXXX,########,36,0,F,2,2,53,81,51,Home,0,277,1807,0,0,0,Heart attack
+XX05358XXXX,########,0,22,M,4,2,41,,,Home,0,884,0,0,0,0,Other
+XX05366XXXX,########,11,0,F,0,1,42,,,Home,0,1127,0,0,0,0,Other
+XX05368XXXX,########,4,0,M,1,2,59,,,Home,0,1842,0,0,0,0,Hemorrhagic stroke
+XX05373XXXX,########,44,0,M,1,1,62,75,53,Home,0,1842,0,0,1,0,Heart attack
+XX05374XXXX,########,18,0,M,1,2,59,,,School/ Sports Complex,0,3255,0,0,0,0,Hemorrhagic stroke
+XX05375XXXX,########,0,16,F,2,2,62,,,Home,0,679,4057,0,0,0,Heart attack
+XX05409XXXX,########,71,0,F,4,2,62,35,57,Not recorded,0,1807,0,0,0,0,Heart attack
+XX05422XXXX,########,3,0,M,2,2,62,88,53,Not recorded,0,679,0,0,0,0,Heart attack
+XX05459XXXX,########,21,0,M,0,0,53,,,Not recorded,0,1842,0,0,1,0,Hemorrhagic stroke
+XX05462XXXX,########,59,0,M,0,0,59,,,Home,0,1894,1643,1893,0,0,Heart attack
+XX05463XXXX,########,8,0,M,0,0,59,,,Not recorded,0,1807,0,0,0,0,Hemorrhagic stroke
+XX05466XXXX,########,18,0,F,0,0,59,,,Not recorded,0,464,0,0,0,0,Suicide
+XX05469XXXX,########,93,0,M,1,2,59,75,62,Home,0,1807,0,0,0,0,Heart attack
+XX05578XXXX,########,37,0,F,1,2,62,75,57,Not recorded,0,1213,0,0,0,1,Heart attack
+XX05579XXXX,########,45,0,M,1,2,62,31,62,Not recorded,0,4078,0,0,0,0,Heart attack
+XX05582XXXX,########,51,0,F,1,2,62,31,57,Not recorded,0,1239,0,0,0,0,Heart attack
+XX05729XXXX,########,0,13,M,0,0,41,,,Home,0,884,0,0,0,0,Other
+XX05737XXXX,########,14,0,F,0,0,62,,,Home,0,4076,0,0,0,0,Heart attack
+XX05739XXXX,########,7,0,M,0,0,51,,,Home,0,460,0,0,0,0,Hemorrhagic stroke
+XX05740XXXX,########,4,0,M,0,0,59,,,School/ Sports Complex,0,1233,0,0,0,0,Hemorrhagic stroke
+XX05746XXXX,########,2,0,M,0,0,59,,,Home,0,4057,0,0,0,0,Heart attack
+XX05747XXXX,########,8,0,M,0,0,62,,,Home,0,1884,0,0,0,0,Heart attack
+XX05748XXXX,########,5,0,M,0,0,59,,,Home,0,1820,0,0,0,0,Hemorrhagic stroke
+XX05749XXXX,########,3,0,M,0,0,62,,,Home,0,611,0,0,0,0,Heart attack
+XX05751XXXX,########,2,0,F,0,0,62,,,Home,0,1842,0,0,0,0,Heart attack
+XX05752XXXX,########,6,0,M,0,0,62,,,Home,0,1395,0,0,0,0,Heart attack
+XX05983XXXX,########,62,0,M,0,0,62,,,Home,0,1807,0,0,0,0,Heart attack
+XX05984XXXX,########,70,0,M,0,0,53,,,Public property,0,1807,604,0,0,0,Heart attack
+XX05987XXXX,########,61,0,F,0,0,62,,,Home,0,4076,4051,0,0,0,Heart attack
+XX06027XXXX,########,19,0,M,0,0,62,75,59,Home,0,1842,0,0,0,0,Heart attack
+XX06042XXXX,########,87,0,M,0,0,62,35,53,Home,0,1878,1842,0,0,0,Heart attack
+XX06393XXXX,########,83,0,F,0,0,62,,,Public property,0,1807,4074,0,0,0,Heart attack
+XX06394XXXX,########,93,0,M,0,0,62,,,Home,0,1884,0,0,0,0,Heart attack
+XX06403XXXX,########,74,0,M,0,0,58,30,64,Home,0,612,4056,0,0,0,Hemorrhagic stroke
+XX06414XXXX,########,60,0,M,0,0,62,79,71,Home,0,4076,1807,0,0,0,Heart attack
+XX06416XXXX,########,81,0,M,0,0,71,,,Home,0,4076,0,0,0,0,Suicide
+XX06437XXXX,########,16,0,M,0,0,52,,,School/ Sports Complex,0,1205,0,0,0,0,Heart attack
+XX06442XXXX,########,17,0,F,0,0,62,,,School/ Sports Complex,0,1205,1807,0,0,0,Heart attack
+XX06460XXXX,########,73,0,M,0,0,62,,,Home,0,1807,0,0,0,0,Heart attack
+XX06462XXXX,########,92,0,F,0,0,62,89,64,Public property,0,1807,1884,0,0,0,Heart attack
+XX06696XXXX,########,56,0,M,0,0,62,75,59,Home,0,1807,478,1135,1,0,Heart attack
+XX06700XXXX,########,66,0,F,0,0,58,,,Public property,0,1884,0,0,0,0,Heart attack
+XX06702XXXX,########,74,0,F,0,0,62,85,68,Home,0,1842,1829,0,1,0,Heart attack
+XX06709XXXX,########,88,0,F,0,0,59,79,53,Home,0,1807,0,0,0,0,Heart attack
+XX06714XXXX,########,49,0,F,0,0,62,,,Home,0,1807,0,0,0,0,Heart attack
+XX06724XXXX,########,87,0,F,0,0,62,,,Home,0,1807,0,0,0,0,Heart attack
+XX06725XXXX,########,90,0,M,0,0,53,79,53,Home,0,1842,0,0,0,0,Heart attack
+XX06726XXXX,########,90,0,F,0,0,58,,,Home,0,1807,1658,0,0,0,Heart attack
+XX07161XXXX,########,49,0,F,1,2,62,85,68,Home,0,4057,0,0,1,0,Heart attack
+XX07248XXXX,########,61,0,F,1,2,62,85,68,Home,0,438,0,0,0,1,Heart attack
+XX07257XXXX,########,14,0,M,1,2,59,,,Home,0,893,0,0,0,0,Hemorrhagic stroke
+XX07325XXXX,########,61,0,M,2,2,57,,,Not recorded,0,4076,1807,0,0,0,Hemorrhagic stroke
+XX07411XXXX,########,2,0,M,0,2,59,,,Not recorded,0,4057,4025,1715,0,0,Hemorrhagic stroke
+XX07780XXXX,########,0,14,F,2,2,53,,,Home,0,1615,1842,0,0,0,Hemorrhagic stroke
+XX07787XXXX,########,0,10,M,4,2,62,,,Home,0,4076,0,0,0,0,Heart attack
+XX07789XXXX,########,0,17,F,1,2,62,,,Not recorded,0,1807,4025,1556,0,0,Heart attack
+XX07798XXXX,########,6,0,M,2,2,53,76,59,Not recorded,0,1141,0,0,0,0,Hemorrhagic stroke
+XX07806XXXX,########,3,0,F,3,2,59,,,Not recorded,0,1807,0,0,0,0,Hemorrhagic stroke
+XX07811XXXX,########,17,0,M,2,2,59,,,School/ Sports Complex,0,1205,1807,0,0,0,Hemorrhagic stroke
+XX07812XXXX,########,0,21,F,1,2,53,,,Home,0,1807,0,0,0,0,Hemorrhagic stroke
+XX07813XXXX,########,0,2,M,1,2,62,,,Not recorded,0,679,1807,613,0,0,Heart attack
+XX07817XXXX,########,8,0,M,2,2,64,,,Home,0,1645,1807,0,0,0,Suicide
+XX07834XXXX,########,12,0,F,1,2,64,,,School/ Sports Complex,0,3283,0,0,0,0,Suicide
+XX07853XXXX,########,0,18,F,1,2,41,,,Home,0,884,0,0,0,0,Other
+XX07854XXXX,########,8,0,M,2,2,41,,,Not recorded,0,1685,0,0,0,0,Other
+XX07861XXXX,########,2,0,M,2,2,59,,,Not recorded,0,1842,0,0,0,0,Hemorrhagic stroke
+XX07867XXXX,########,0,22,F,3,2,53,,,Not recorded,0,1842,0,0,0,0,Heart attack
+XX07872XXXX,########,3,0,F,1,2,59,,,Not recorded,0,1842,0,0,0,0,Hemorrhagic stroke
+XX07876XXXX,########,88,0,M,1,2,62,32,58,Public property,0,4074,0,0,0,0,Heart attack
+XX07886XXXX,########,21,0,M,4,2,62,75,52,School/ Sports Complex,0,3299,0,0,0,0,Heart attack
+XX07887XXXX,########,79,0,F,1,2,62,76,53,Home,0,519,0,0,0,0,Heart attack
+XX07888XXXX,########,69,0,F,1,2,62,89,64,School/ Sports Complex,0,3255,0,0,0,0,Heart attack
+XX07924XXXX,########,3,0,M,2,2,59,,,Home,0,4057,0,0,0,0,Hemorrhagic stroke
+XX07925XXXX,########,81,0,F,1,2,59,30,53,Public property,0,4076,4057,0,0,0,Hemorrhagic stroke
+XX07958XXXX,########,59,0,F,1,2,64,30,64,Home,0,1807,0,0,0,0,Suicide
+XX07980XXXX,########,57,0,M,1,2,59,,,Public property,0,4030,0,0,0,0,Heart attack
+XX07982XXXX,########,47,0,M,1,2,59,,,Home,0,1807,0,0,0,0,Heart attack
+XX08071XXXX,########,21,0,M,0,0,59,76,57,Street,0,1333,0,0,1,0,Heart attack
+XX08240XXXX,########,58,0,M,0,0,64,75,52,Not recorded,0,1807,0,0,0,0,Suicide
+XX08254XXXX,########,5,0,M,4,2,59,,,Home,0,1842,0,0,0,0,Hemorrhagic stroke
+XX08277XXXX,########,5,0,M,1,2,59,,,Home,0,1842,0,0,0,0,Hemorrhagic stroke
+XX08290XXXX,########,13,0,F,0,1,57,,,School/ Sports Complex,0,1205,0,0,0,0,Hemorrhagic stroke
+XX08292XXXX,########,8,0,F,1,2,62,,,School/ Sports Complex,0,1865,0,0,0,0,Heart attack
+XX08295XXXX,########,88,0,F,1,2,53,35,53,Home,0,4010,1807,0,0,0,Hemorrhagic stroke
+XX08739XXXX,########,8,0,M,0,0,59,,,Not recorded,0,557,604,0,0,0,Heart attack
+XX08740XXXX,########,32,0,F,0,0,62,75,52,Not recorded,0,611,676,0,0,0,Heart attack
+XX08748XXXX,########,0,16,M,0,0,62,,,Not recorded,0,1395,0,0,0,0,Heart attack
+XX08755XXXX,########,47,0,F,0,0,62,,,Not recorded,0,1884,1842,0,0,0,Heart attack
+XX08769XXXX,########,85,0,M,0,0,52,75,58,Home,0,1842,0,0,0,0,Heart attack
+XX09185XXXX,########,12,0,M,1,0,59,,,Home,0,1842,0,0,0,0,Hemorrhagic stroke
+XX09198XXXX,########,36,0,M,1,0,59,75,62,Not recorded,0,1893,0,0,1,0,Heart attack
+XX09204XXXX,########,85,0,F,1,0,53,,,Public property,0,1807,649,0,0,0,Hemorrhagic stroke
+XX09219XXXX,########,76,0,F,1,0,62,,,Home,0,1807,4080,0,0,0,Heart attack
+XX09221XXXX,########,56,0,F,1,0,53,76,53,Public property,0,1646,0,0,0,0,Heart attack
+XX09223XXXX,########,16,0,F,1,0,62,,,Home,0,611,1884,1807,0,0,Heart attack
+XX09229XXXX,########,31,0,M,1,0,59,,,Home,0,1615,0,0,0,0,Hemorrhagic stroke
+XX09245XXXX,########,82,0,F,1,2,59,,,Public property,0,4076,1807,0,0,0,Heart attack
+XX09247XXXX,########,92,0,F,1,2,62,82,48,Home,0,611,1934,0,0,1,Heart attack
+XX09258XXXX,########,29,0,M,1,2,62,76,53,Not recorded,0,1842,0,0,1,0,Heart attack
+XX09260XXXX,########,22,0,F,2,0,62,75,53,Not recorded,0,1807,0,0,1,0,Heart attack
+XX09265XXXX,########,66,0,M,1,2,71,,,School/ Sports Complex,0,3299,0,0,0,0,Heart attack
+XX09755XXXX,########,79,0,F,1,2,53,75,53,Home,0,1807,0,0,0,0,Hemorrhagic stroke
+XX09757XXXX,########,0,8,F,1,2,53,,,Home,0,4076,1807,0,0,0,Hemorrhagic stroke
+XX09784XXXX,########,5,0,M,0,2,59,,,Home,0,4078,0,0,0,0,Heart attack
+XX09787XXXX,########,21,0,M,0,2,53,75,59,Home,0,4004,0,0,0,0,Heart attack
+XX09789XXXX,########,25,0,M,0,1,62,76,59,Home,0,4057,0,0,1,0,Heart attack
+XX09792XXXX,########,87,0,F,0,2,62,,,Home,0,1884,0,0,0,0,Heart attack
+XX09794XXXX,########,70,0,M,0,2,59,75,62,Home,0,4076,0,0,0,1,Heart attack
+XX09800XXXX,########,21,0,F,0,2,71,33,71,Home,0,4076,0,0,0,0,Hemorrhagic stroke
+XX09802XXXX,########,18,0,F,0,2,53,75,52,Home,0,4076,604,0,0,0,Heart attack
+XX09803XXXX,########,64,0,M,0,2,62,79,71,Home,0,1807,0,0,0,1,Heart attack
+XX09804XXXX,########,15,0,F,0,2,62,76,59,Home,0,1884,0,0,0,0,Heart attack
+XX09805XXXX,########,91,0,M,0,2,62,,,Public property,0,1807,0,0,0,0,Heart attack
+XX09808XXXX,########,64,0,F,0,2,62,,,Home,0,604,4056,0,0,0,Heart attack
+XX09815XXXX,########,65,0,F,0,2,58,,,Home,0,1884,0,0,0,1,Hemorrhagic stroke
+XX09816XXXX,########,27,0,F,0,2,71,,,Home,0,557,0,0,0,0,Heart attack
+XX09821XXXX,########,30,0,M,0,2,53,,,Home,0,1864,0,0,0,0,Hemorrhagic stroke
+XX09822XXXX,########,82,0,F,0,2,62,76,57,Home,0,1807,0,0,0,0,Heart attack
+XX09827XXXX,########,0,1,M,0,2,53,,,Home,0,1519,0,0,0,0,Heart attack
+XX09829XXXX,########,2,0,M,0,1,56,,,Home,0,1390,0,0,0,0,Hemorrhagic stroke
+XX09830XXXX,########,55,0,M,0,1,64,75,52,Home,0,4078,0,0,0,0,Suicide
+XX09831XXXX,########,90,0,M,0,2,62,36,71,Home,0,1807,0,0,0,0,Heart attack
+XX09832XXXX,########,96,0,M,0,2,62,,,Public property,0,1807,0,0,0,0,Heart attack
+XX09833XXXX,########,85,0,F,0,2,53,,,Home,0,4074,0,0,0,1,Heart attack
+XX09834XXXX,########,83,0,F,0,2,59,,,Home,0,1884,1645,0,1,0,Heart attack
+XX09836XXXX,########,80,0,M,0,2,62,85,71,Home,0,1807,0,0,0,1,Heart attack
+XX09838XXXX,########,17,0,F,0,2,64,,,School/ Sports Complex,0,3274,1284,0,0,0,Suicide
+XX09839XXXX,########,95,0,F,0,2,62,79,57,Home,0,1807,0,0,0,1,Heart attack
+XX09841XXXX,########,2,0,F,0,2,53,32,71,Home,0,1842,0,0,0,0,Hemorrhagic stroke
+XX09849XXXX,########,21,0,M,2,2,62,,,Home,0,1807,0,0,1,0,Heart attack
+XX09853XXXX,########,32,0,M,0,0,59,,,Not recorded,0,1313,0,0,0,0,Heart attack
+XX09855XXXX,########,0,20,M,1,2,59,,,Home,0,670,4057,0,0,0,Heart attack
+XX09858XXXX,########,83,0,M,1,2,58,31,53,Home,0,413,0,0,0,0,Heart attack
+XX09862XXXX,########,32,0,F,2,2,64,30,64,Home,0,1842,676,0,0,0,Suicide
+XX09867XXXX,########,93,0,M,1,2,57,92,57,Home,0,1842,0,0,0,0,Hemorrhagic stroke
+XX09877XXXX,########,0,14,F,1,1,41,,,Home,0,1103,0,0,0,0,Other
+XX09878XXXX,########,0,3,M,1,2,62,,,Home,0,4014,1553,0,0,0,Heart attack
+XX09885XXXX,########,12,0,M,4,2,71,,,School/ Sports Complex,0,1205,0,0,0,0,Suicide
+XX09889XXXX,########,82,0,F,1,2,53,,,Home,0,1807,4057,0,0,0,Hemorrhagic stroke
+XX09892XXXX,########,0,0,F,0,0,62,79,57,Home,0,1894,1817,0,0,0,Heart attack
+XX09896XXXX,########,0,0,M,0,1,59,75,62,Public property,0,687,0,0,1,1,Hemorrhagic stroke
+XX09898XXXX,########,3,0,F,1,2,59,,,Home,0,1842,0,0,0,0,Heart attack
+XX09901XXXX,########,27,0,F,1,2,58,75,62,Home,0,611,1934,0,0,0,Heart attack
+XX09902XXXX,########,83,0,F,1,2,62,75,58,Home,0,1114,0,0,0,0,Heart attack
+XX09910XXXX,########,55,0,F,0,2,58,31,57,Not recorded,0,1842,5011,0,1,0,Hemorrhagic stroke
+XX09920XXXX,########,15,0,F,1,2,59,,,School/ Sports Complex,0,1205,0,0,0,0,Hemorrhagic stroke
+XX09923XXXX,########,0,23,M,1,2,62,,,Home,0,1864,1807,0,0,0,Heart attack
+XX09925XXXX,########,18,0,M,1,2,62,,,Home,0,1842,0,0,0,0,Heart attack
+XX09926XXXX,########,89,0,M,1,2,59,,,Home,0,4076,1884,0,0,0,Heart attack
+XX09933XXXX,########,4,0,M,4,2,59,,,Public property,0,1893,0,0,0,0,Hemorrhagic stroke
+XX09934XXXX,########,15,0,M,1,2,52,,,School/ Sports Complex,0,3272,0,0,0,0,Heart attack
+XX09936XXXX,########,21,0,F,1,2,64,,,School/ Sports Complex,0,4016,0,0,0,0,Suicide
+XX09938XXXX,########,84,0,M,1,2,57,75,62,Public property,0,1842,1893,0,0,0,Hemorrhagic stroke
+XX09944XXXX,########,22,0,F,1,2,51,,,Home,0,463,0,0,0,0,Hemorrhagic stroke
+XX09945XXXX,########,3,0,M,1,2,41,,,Home,0,1381,0,0,0,0,Other
+XX09955XXXX,########,3,0,F,1,2,59,,,Home,0,4057,0,0,0,0,Hemorrhagic stroke
+XX09963XXXX,########,29,0,F,0,0,59,,,Not recorded,0,1842,0,0,1,0,Hemorrhagic stroke
+XX09964XXXX,########,4,0,F,0,0,56,,,Not recorded,0,1395,0,0,0,0,Hemorrhagic stroke
+XX10343XXXX,########,58,0,F,1,2,62,,,Not recorded,0,1842,0,0,0,0,Heart attack
+XX10345XXXX,########,44,0,F,1,2,59,,,Home,0,649,0,0,0,0,Hemorrhagic stroke
+XX10350XXXX,########,51,0,F,1,2,62,,,Not recorded,0,1842,0,0,0,0,Heart attack
+XX10351XXXX,########,91,0,M,1,2,57,,,Home,0,1817,0,0,0,0,Suicide
+XX10352XXXX,########,87,0,M,1,2,62,,,Public property,0,1807,0,0,0,0,Heart attack
+XX10358XXXX,########,54,0,M,1,2,62,,,Home,0,4076,1807,0,0,0,Heart attack
+XX10359XXXX,########,5,0,M,1,2,62,75,59,Home,0,519,0,0,0,0,Heart attack
+XX10363XXXX,########,67,0,F,2,2,62,76,53,Public property,0,1807,0,0,0,0,Heart attack
+XX10366XXXX,########,66,0,F,1,2,62,,,Home,0,1842,676,0,0,0,Heart attack
+XX10368XXXX,########,25,0,F,2,2,62,,,Home,0,648,0,0,0,0,Heart attack
+XX10374XXXX,########,62,0,M,2,2,52,,,Home,0,413,0,0,0,0,Heart attack
+XX10375XXXX,########,0,10,F,1,2,53,,,Home,0,4057,0,0,0,0,Hemorrhagic stroke
+XX10379XXXX,########,28,0,M,1,2,52,,,Home,0,1865,0,0,0,0,Heart attack
+XX10381XXXX,########,89,0,M,1,2,62,,,Home,0,649,0,0,0,0,Heart attack
+XX10964XXXX,########,0,9,F,0,0,62,,,Home,0,4076,1807,0,0,0,Heart attack
+XX10965XXXX,########,11,0,M,0,0,62,,,School/ Sports Complex,0,1807,1200,0,0,0,Heart attack
+XX10966XXXX,########,9,0,M,0,0,62,,,School/ Sports Complex,0,1242,0,0,0,0,Heart attack
+XX10970XXXX,########,14,0,M,0,0,52,,,School/ Sports Complex,0,1205,0,0,0,0,Heart attack
+XX10971XXXX,########,5,0,F,0,0,59,,,School/ Sports Complex,0,1200,0,0,0,0,Hemorrhagic stroke
+XX10973XXXX,########,3,0,F,0,0,62,,,Home,0,679,0,0,0,0,Heart attack
+XX10976XXXX,########,2,0,M,0,0,53,,,Home,0,5021,0,0,0,0,Hemorrhagic stroke
+XX10984XXXX,########,16,0,M,0,0,59,,,Not recorded,0,1295,0,0,0,0,Hemorrhagic stroke
+XX10986XXXX,########,5,0,M,0,0,41,,,School/ Sports Complex,0,1381,676,0,0,0,Other
+XX10987XXXX,########,14,0,M,0,0,59,,,School/ Sports Complex,0,1205,0,0,0,0,Hemorrhagic stroke
+XX10990XXXX,########,16,0,F,0,0,62,,,School/ Sports Complex,0,1807,0,0,0,0,Heart attack
+XX10991XXXX,########,3,0,F,0,0,59,,,Home,0,1807,0,0,0,0,Hemorrhagic stroke
+XX11054XXXX,########,48,0,M,1,1,57,30,71,Not recorded,0,5033,0,0,0,0,Hemorrhagic stroke
+XX11070XXXX,########,3,0,M,1,2,59,,,School/ Sports Complex,0,4056,0,0,0,0,Hemorrhagic stroke
+XX11074XXXX,########,9,0,M,1,2,59,,,Not recorded,0,1807,679,0,0,0,Hemorrhagic stroke
