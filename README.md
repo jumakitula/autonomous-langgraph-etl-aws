@@ -17,6 +17,21 @@ An **event-driven, self-healing autonomous data engineering platform** built wit
 
 ![Autonomous LangGraph ETL Architecture](docs/architecture.png)
 
+### Multi-Agent Execution Flow
+
+```mermaid
+flowchart LR
+    S3B["S3 Bronze (`bronze/`)"] -->|S3 Event| L["AWS Lambda (`lambda_handler`)"]
+    L --> OBS["Observer / Dispatcher"]
+    OBS --> PROF["Profiler Agent (Gemini / OpenAI)"]
+    PROF -->|Schema -> DynamoDB| ENG["Engineer Agent + Compile Gate"]
+    ENG -->|Validated Script -> S3| OP["Operator Agent -> AWS Glue (PySpark)"]
+    OP -->|Success -> Silver Parquet| GOLD["Gold Analytics + Glue Crawler"]
+    GOLD -->|Athena Table Ready| REP["Analyst Reporter -> Amazon SNS"]
+    OP -->|FAILED <= MAX_RETRY_COUNT| HEAL["Healing Agent (Logs + S3 Inspection)"]
+    HEAL -->|Patched Script| OP
+```
+
 ### Key Engineering Highlights
 
 - **Multi-Provider LLM Abstraction (`src/langgraph_orchestrator.py`)**: Supports **Google Gemini** (`langchain-google-genai`) as a first-class provider alongside **OpenAI**, selectable via `LLM_PROVIDER` without altering orchestration logic.
