@@ -147,3 +147,7 @@ def test_parse_s3_uri_valid_and_invalid() -> None:
 
     with pytest.raises(ValueError, match="s3://"):
         glue_runner.parse_s3_uri("/local/path/script.py")
+
+    for bad_uri in ("s3://my-lakehouse", "s3://my-lakehouse/", "s3:///scripts/run_1.py"):
+        with pytest.raises(ValueError, match="S3 URI|s3://bucket/key"):
+            glue_runner.parse_s3_uri(bad_uri)

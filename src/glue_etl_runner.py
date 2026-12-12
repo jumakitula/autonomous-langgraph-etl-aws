@@ -17,11 +17,15 @@ from pyspark.context import SparkContext
 
 
 def parse_s3_uri(s3_uri: str) -> tuple[str, str]:
-    """Split an S3 URI (`s3://bucket/key`) into `(bucket, key)`."""
+    """Split an S3 URI (`s3://bucket/key`) into non-empty `(bucket, key)`."""
     if not s3_uri.startswith("s3://"):
         raise ValueError(f"Expected an s3:// URI, got: {s3_uri!r}")
     path_stripped = s3_uri[len("s3://") :]
+    if "/" not in path_stripped:
+        raise ValueError(f"Expected an s3://bucket/key URI, got: {s3_uri!r}")
     bucket_name, script_key = path_stripped.split("/", 1)
+    if not bucket_name or not script_key:
+        raise ValueError(f"Expected non-empty bucket and key in S3 URI, got: {s3_uri!r}")
     return bucket_name, script_key
 
 
